@@ -3,6 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VoidForge/dsh-prompt-fragments.git"
+  },
   "type": "module",
   "description": "Rewrites chosen fragments of the assembled system prompt with a rule list edited on the bundle's Plugins page.",
   "main": "./lib/index.js",

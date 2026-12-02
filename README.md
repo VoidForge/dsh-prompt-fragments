@@ -10,10 +10,11 @@ The bundle ships `rules: []`. A fresh install changes no prompt text.
 ## Install
 
 Install the directory from the **Plugins** page, then open the bundle's detail
-page. The page places the rule editor between the description and the bundle's
-rows. The built entry points under `lib/` are committed, so a linked or git
-install needs no build step, and the package has no install script and no
-command-line interface.
+page. A git install works from the repository as it is:
+`https://github.com/VoidForge/dsh-prompt-fragments`. The page places the rule
+editor between the description and the bundle's rows. The built entry points
+under `lib/` are committed, so a linked or git install needs no build step, and
+the package has no install script and no command-line interface.
 
 The Host row is `prompt-fragments` in `cordis.patch.yml`. The browser half is
 declared through `dsh.client` and loads as one classic script.
