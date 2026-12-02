@@ -1,0 +1,6 @@
+# Prompt fragments bundle layer: one profile entry that owns the Host
+# configuration schema and, through `dsh.client`, the browser half. No config
+# block, so the schema defaults apply: the plugin starts enabled with no rules.
+- insert:
+    - id: prompt-fragments
+      name: '@local/dsh-prompt-fragments'
